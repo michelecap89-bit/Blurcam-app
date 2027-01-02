@@ -1,0 +1,6 @@
+numero=68
+nome=0.68
+sha256=58732c0c7aed38743b247c8a3470b7240cc209c8164d7999248c3f3180aba44c
+misura=413306992
+pezzo=90000000
+novita=I Log prendono i colori delle tue riprese con la Sony: viso chiaro, neri profondi, bianco pulito, giallo dorato | Salvataggio a 10 bit: di partenza sui Log, per gli altri video si accende in Regola | Cambiando filtro cambiano anche luce e contrasto automatici | Gli 8K si salvano con lo sfocato
